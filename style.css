@@ -1,0 +1,1220 @@
+body {
+  background-image: url('foto de fundo.png');
+  height: 270vh;
+}
+/* fonte*/
+.inter-uniquifier {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight weight
+  font-style normal;
+}
+/* navbar*/
+.navbar {
+  position: fixed; /* Fixa no topo */
+  top: 20px;       /* Pequena distância do topo */
+  left: 50%;
+  transform: translateX(-50%); /* Centraliza horizontalmente */
+  width: 100%;      /* Largura da navbar */
+  max-width: 1600px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background: rgba(0, 0, 0, 0.2); /* Transparência */
+  backdrop-filter: blur(10px);          /* Desfoque */
+  border-radius: 20px;                  /* Bordas arredondadas */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  z-index: 1000;
+}
+
+/* Logo */
+.logo {
+  font-size: 1.0rem;
+  font-weight: bold;
+  color: white;
+  font-family: Inter, sans-serif;
+
+}
+
+.logo span{
+  color: rgba(40, 44, 224, 1);
+}
+
+/* Links da Navbar */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  font-family: Inter, sans-serif;
+
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  padding: 5px 10px;
+  transition: 0.3s;
+  border-radius: 8px;
+  font-family: Inter, sans-serif;
+}
+
+.nav-links li a:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/*darkmode*/
+
+
+[data-theme="light"] body {
+  background-image: url('whitemode.png'); /* Foto de fundo branca para light mode */
+}
+[data-theme="light"] body::before {
+  background: rgba(255, 255, 255, 0.8); /* Overlay branco para light mode */
+}
+.dark-mode-btn {
+  background: var(--btn-bg);
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  padding: 12px;
+  box-shadow: 0 4px 8px var(--btn-shadow);
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 20px;
+}
+.dark-mode-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 12px var(--btn-shadow);
+}
+.icon {
+  width: 24px;
+  height: 24px;
+  transition: transform 0.5s ease;
+  color: var(--text-color);
+}
+[data-theme="light"] .icon {
+  transform: rotate(180deg);
+}
+
+/* texto escrito ola...*/
+
+
+.texto-ola {
+  position: absolute;
+  top: 210px; /* ajuste conforme o layout */
+  left: 130px; /* opcional */
+  color: white;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Linha principal */
+.texto-ola h1 {
+  font-size: 48px;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* Nome em destaque azul */
+.texto-ola span {
+  color: #1E40FF; /* tom de azul forte */
+}
+
+/* Subtítulo */
+.texto-ola h2 {
+  font-size: 48px;
+  font-weight: 600;
+  margin: 1px 0 0 0;
+  line-height: 1.2;
+}
+
+#typing {
+  color: #ffffff; /* cor do texto animado */
+  border-right: 2px solid #ffffff; /* cursor piscando */
+  padding-right: 5px;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+
+/* card com codigos*/
+
+.right-cards {
+  position: absolute; /* permite posicionar livremente */
+  top: 50%; /* centraliza verticalmente */
+  right: 100px; /* distância da borda direita */
+  transform: translateY(-50%);
+  display: flex;
+  gap: 40px; /* espaço entre os cards */
+  max-width: 900px;
+  align-items: flex-start;
+  padding: 20px;
+  z-index: 1000;
+  font-family: 'Courier New', Courier, monospace;
+  background: transparent; /* opcional, pode remover */
+}
+
+.card {
+  background: rgba(20, 25, 40, 0.85);
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  padding: 25px;
+  color: white;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: background 0.3s ease;
+}
+
+/* Card maior (código) */
+.code-card {
+  width: 580px;
+  max-height: 320px;
+  font-size: 14px;
+  overflow-y: auto;
+  margin-left: 970px;
+  margin-top: 200px;
+  border: 01px solid rgba(135, 123, 123, 1);
+  background: rgba(0, 0, 0, 0.2); /* Transparência */
+  backdrop-filter: blur(10px); 
+}
+.tag {
+  color: rgba(200, 45, 124, 1); /* vermelho para tags (body, h1, ol, li) */
+}
+[data-theme="light"] .tag {
+  color: rgb(167, 39, 105);
+}
+
+.attr {
+  color: #00ff7f; /* verde para atributos (class) */
+}
+[data-theme="light"] .attr {
+  color: #028242;
+}
+
+.value {
+  color: #ffd700; /* amarelo para valores ("intermediario") */
+}
+[data-theme="light"] .value {
+  color: #a18900;
+}
+
+
+.code-card pre {
+  margin: 0;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+/* Card menor (texto) */
+.text-card {
+  width: 300px;
+  font-size: 15px;
+  line-height: 1.5;
+  margin-left: 1350px;
+ margin-top: -50px;
+ font-family: Inter,sans-serif;
+ border: 01px solid rgba(135, 123, 123, 1);
+ 
+}
+
+.text-card p {
+  margin: 0;
+}
+
+.highlight {
+  font-weight: 700;
+  color: #1e90ff; /* tom azul parecido com o do nome na imagem */
+}
+
+.comment {
+  color: #999;
+  font-style: italic;
+}
+
+/* Scrollbar personalizada para código */
+.code-card::-webkit-scrollbar {
+  width: 6px;
+}
+.code-card::-webkit-scrollbar-thumb {
+  background-color: #1e90ff;
+  border-radius: 3px;
+}
+
+/* Modo claro */
+[data-theme="light"] .card {
+  background: rgba(255, 255, 255, 0.85);
+  color: #222;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+[data-theme="light"] .highlight {
+  color: #0056b3;
+}
+
+[data-theme="light"] .comment {
+  color: #666;
+}
+ .amarelo{
+  color: yellow;
+ }
+
+ /* botoes*/
+
+ .buttons {
+  margin-top: 40px;
+  display: flex;
+  gap: 20px;
+}
+
+.btn {
+  padding: 6px 22px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 12px;
+  transition: all 0.3s ease;
+  font-family: Inter, sans-serif;
+  display: flex; /* ícone + texto lado a lado */
+  align-items: center;
+  justify-content: center;
+  gap: 8px; /* espaço entre ícone e texto */
+  margin-top: -280px;
+  height: 20px;
+  
+}
+
+/* Botão do LinkedIn */
+.btn.linkedin {
+  background-color: rgba(27, 81, 253, 1);
+  color: white;
+  margin-left: 125px;
+  
+}
+
+.btn.linkedin:hover {
+  background-color: rgba(27, 81, 253, 1);
+  transform: translateY(-3px);
+  font-weight: 20px;
+}
+
+/* Botão do GitHub */
+.btn.github {
+  background-color: transparent;
+  color: white;
+  border: 1.5px solid #fff;
+
+}
+
+.btn.github:hover {
+  transform: translateY(-3px);
+}
+
+/* card do sobre mim com foto*/
+
+.photo-card {
+  width: 330px;
+  height: 200px;
+  background: rgba(0, 0, 0, 0.2); /* Transparência */
+  backdrop-filter: blur(10px); 
+  border-radius: 18px;
+  border: 01px solid rgba(135, 123, 123, 1);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  display: flex;
+  flex-direction: column; /* empilha o texto e a imagem */
+  align-items: center;
+  justify-content: center;
+  padding: 15px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+  margin-left: 128px;
+}
+
+/* efeito no hover */
+.photo-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.4);
+}
+
+/* texto "<imagem>" */
+.photo-card h3 {
+  color: #ffffff;
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+  margin-bottom: 15px;
+  margin-top: -20px;
+  
+}
+
+/* imagem */
+.photo-card img {
+  width: 45%;
+  height: auto;
+  max-height: 250px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+[data-theme="light"] .photo-card {
+  background: rgba(255, 255, 255, 0.85);
+  color: #222;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+[data-theme="light"] .txt-img {
+  color: #000000;
+}
+.txt-img{
+ font-size: 20px;
+ margin-right: 100px;
+ top: -20px;
+ 
+}
+
+/* texto sobre mim*/
+.about {
+  max-width: 600px;
+  margin-top: 80px;
+  margin-left: 550px; /* ajusta conforme onde quer posicionar */
+  font-family: 'Poppins', sans-serif;
+  color: white;
+}
+
+/* Título principal */
+.about-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 1px;
+  color: #fafafa;
+  font-family: Inter, sans-serif; /* azul destaque */
+  margin-top: -300px;
+}
+
+/* Subtítulo */
+.about-subtitle {
+  font-size: 18px;
+  font-weight: 500;
+  color: #ccc;
+  margin-bottom: 20px;
+  
+}
+
+/* Texto descritivo */
+.about-text {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #e0e0e0;
+  max-width: 700px;
+}
+
+/* 🌞 Modo claro */
+[data-theme="light"] .about {
+  color: #222;
+}
+
+[data-theme="light"] .about-title {
+  color: #000000;
+}
+
+[data-theme="light"] .about-subtitle {
+  color: #555555;
+}
+
+[data-theme="light"] .about-text {
+  color: #1c1c1c;
+}
+
+/* parte das habilidades*/
+
+.skills {
+  text-align: center;
+  margin-top: 80px;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+}
+
+.skills-title {
+  font-size: 33px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 40px;
+  font-family: Inter, sans-serif;
+}
+
+/* Container dos ícones */
+.skills-icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* Caixa azul atrás de cada ícone */
+.icon-box {
+  background: rgb(20 25 40 / 85%); /* azul escuro */
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.icon-box:hover {
+  transform: translateY(-5px);
+  background: #1e90ff; /* muda pra azul mais claro no hover */
+}
+
+/* Ícones */
+.icon-box i {
+  font-size: 30px;
+  color: white;
+  transition: color 0.3s ease;
+}
+
+/* Ícone muda de cor no hover */
+.icon-box:hover i {
+  color: #fff;
+}
+
+/* 🌞 Modo claro */
+[data-theme="light"] .icon-box {
+  background: #e0e0e0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+[data-theme="light"] .icon-box i {
+  color: #000000;
+}
+
+[data-theme="light"] .skills-title {
+  color: #000000;
+}
+/* parte dos projetos*/
+
+.projetos {
+  text-align: center;
+  margin-top: 80px;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+}
+[data-theme="light"] .projetos {
+  color: #000;
+}
+
+.projetos-titulo {
+  font-size: 80px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 40px;
+  font-family: Inter, sans-serif;
+}
+[data-theme="light"] .projetos-titulo {
+  color: #000;
+}
+
+/* cards dos projetos */
+
+.projeto-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 30px;
+  padding: 40px;
+  margin: 40px auto;
+  width: 80%;
+  max-width: 1000px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+  opacity: 0;
+  transform: translateX(0);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+[data-theme="light"] .projeto-card {
+  background: rgba(255, 255, 255, 0.6);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+/* Animações de entrada */
+.scroll-anim.direita {
+  transform: translateX(100px);
+}
+
+.scroll-anim.esquerda {
+  transform: translateX(-100px);
+}
+
+.projeto-card.visivel {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Cards invertidos (imagem à direita) */
+.projeto-card.esquerda {
+  flex-direction: row-reverse;
+}
+
+/* Container da imagem */
+.img-box {
+  flex: 1;
+  max-width: 250px;
+  height: 250px;
+  background: #d9d9d9;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+[data-theme="light"] .img-box {
+  background: #f2f2f2;
+}
+
+.img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+/* Área de conteúdo */
+.conteudo {
+  text-align: left;
+  max-width: 600px;
+  padding: 0 20px;
+}
+[data-theme="light"] .conteudo {
+  color: #000;
+}
+
+.conteudo h3 {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+[data-theme="light"] .conteudo h3 {
+  color: #000;
+}
+
+.conteudo p {
+  color: #ddd;
+  line-height: 1.5;
+}
+[data-theme="light"] .conteudo p {
+  color: #333;
+}
+
+.tecnologias {
+  color: #1e90ff;
+  margin-top: 10px;
+}
+[data-theme="light"] .tecnologias {
+  color: #0077ff;
+}
+
+/* Deixa todo o card clicável */
+.link-card {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efeito hover */
+.link-card:hover .projeto-card {
+  transform: scale(1.02);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+  cursor: pointer;
+}
+[data-theme="light"] .link-card:hover .projeto-card {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* botao ver todos */
+
+/* Container que centraliza o botão */
+.botao-centro {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 40px;
+}
+
+/* Estilo do botão */
+.btn-ver-todos {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+  text-decoration: none;
+  border: 1px solid #1e90ff;
+  border-radius: 10px;
+  background: transparent;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 5px rgba(30, 144, 255, 0.3);
+  position: relative;
+  font-family: Inter, sans-serif;
+}
+[data-theme="light"] .btn-ver-todos {
+  color: #000;
+  border: 1px solid #0077ff;
+  box-shadow: 0 0 5px rgba(0, 119, 255, 0.3);
+}
+
+/* Efeito de luz suave ao redor */
+.btn-ver-todos:hover {
+  border-color: #1e90ff;
+  box-shadow: 0 0 15px rgba(30, 144, 255, 0.8),
+              0 0 30px rgba(30, 144, 255, 0.4);
+  transform: translateY(-2px);
+}
+[data-theme="light"] .btn-ver-todos:hover {
+  box-shadow: 0 0 15px rgba(0, 119, 255, 0.8),
+              0 0 30px rgba(0, 119, 255, 0.4);
+}
+
+/* Seta */
+.btn-ver-todos .seta {
+  font-size: 18px;
+  transition: transform 0.3s ease;
+}
+[data-theme="light"] .btn-ver-todos .seta {
+  color: #0077ff;
+}
+
+/* Efeito na seta ao passar o mouse */
+.btn-ver-todos:hover .seta {
+  transform: translate(3px, -3px);
+}
+
+
+/* parte do entre em contato comigo e formularios */
+
+/* ======= SEÇÃO DE CONTATO ======= */
+.contato {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 100px;
+  margin: 140px auto;
+  width: 85%;
+  max-width: 1200px;
+  font-family: 'Inter', sans-serif;
+  color: #ffffff;
+}
+
+/* Lado esquerdo */
+.contato-esquerda h2 {
+  font-size: 55px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  line-height: 1.2;
+}
+
+.contato-links {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+/* ======= BOTÕES SOCIAIS ======= */
+.btn-social {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px; /* espaço entre ícone e texto */
+  padding: 6px 16px;
+  border-radius: 10px;
+  font-size: 15px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+/* Ícones dentro dos botões */
+.btn-social img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+  display: block;
+  
+}
+
+/* Cores individuais */
+.linkedin {
+  background-color: #0a66c2;
+  color: #fff;
+}
+
+.github {
+  background-color: transparent;
+  color: #fff;
+  border: 1.5px solid #fff;
+}
+
+/* Efeito hover */
+.btn-social:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 15px rgba(30, 144, 255, 0.7);
+}
+
+/* Texto "ou" e telefone */
+.ou {
+  color: #ffffff;
+  margin: 15px 0;
+  font-size: 23px;
+  margin-left: 119px;
+}
+
+.telefone {
+  font-size: 30px;
+  color: #ddd;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  
+}
+
+/* ======= FORMULÁRIO ======= */
+.form-contato {
+  background: transparent;
+  border: 1px solid rgba(30, 144, 255, 0.4);
+  border-radius: 20px;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 520px;
+  box-shadow: 0 0 20px rgba(30,144,255,0.25);
+}
+
+.form-contato input,
+.form-contato textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid rgba(30, 144, 255, 0.4);
+  border-radius: 10px;
+  background: transparent;
+  color: #fff;
+  font-size: 16px;
+  font-family: 'Inter', sans-serif;
+}
+
+.form-contato textarea {
+  height: 130px;
+  resize: none;
+}
+
+.form-contato input:focus,
+.form-contato textarea:focus {
+  outline: none;
+  border-color: #1e90ff;
+  box-shadow: 0 0 10px rgba(30, 144, 255, 0.5);
+}
+
+.form-contato button {
+  background-color: #1e8fff00;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100px;
+  margin-left: 215px;
+  border: 1.5px solid #0077ff;
+}
+
+.form-contato button:hover {
+  background-color: #0077ff;
+  transform: translateY(-3px);
+  box-shadow: 0 0 15px rgba(30,144,255,0.6);
+}
+
+/* ======= LIGHT MODE ======= */
+[data-theme="light"] .contato {
+  color: #000;
+}
+
+[data-theme="light"] .form-contato {
+  border-color: rgba(0, 0, 0, 0.2);
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+[data-theme="light"] .form-contato input,
+[data-theme="light"] .form-contato textarea {
+  color: #000;
+  border-color: rgba(0, 0, 0, 0.2);
+}
+
+[data-theme="light"] .form-contato button {
+  background-color: #1e90ff;
+  color: #fff;
+}
+
+[data-theme="light"] .telefone {
+  color: #000000;
+}
+
+[data-theme="light"] .ou {
+  color: #000000;
+}
+
+[data-theme="light"] .github {
+  background-color: #e3e3e3;
+  color: #000;
+  border: none;
+}
+
+/* rodapé do site */
+
+
+/* ======= RODAPÉ ======= */
+.rodape {
+  text-align: center;
+  padding: 30px 0 20px;
+  font-family: 'Inter', sans-serif;
+  color: #fff;
+  background: transparent;
+  margin-top: 80px;
+}
+
+/* Linha azul no topo */
+.rodape .linha {
+  width: 80%;
+  height: 2px;
+  background-color: #1e90ff;
+  margin: 0 auto 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(30,144,255,0.6);
+}
+
+/* Texto */
+.rodape p {
+  font-size: 16px;
+  color: #aaa;
+}
+
+.rodape p span {
+  color: #1e90ff;
+  font-weight: 600;
+}
+
+/* ======= LIGHT MODE ======= */
+[data-theme="light"] .rodape {
+  color: #000;
+}
+
+[data-theme="light"] .rodape .linha {
+  background-color: #1e90ff;
+  box-shadow: 0 0 10px rgba(30,144,255,0.5);
+}
+
+[data-theme="light"] .rodape p {
+  color: #000000;
+}
+
+[data-theme="light"] .rodape p span {
+  color: #1e90ff;
+}
+
+/* botao de voltar ao topo */
+
+/* ======= BOTÃO VOLTAR AO TOPO ======= */
+#btnTopo {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 45px;
+  height: 45px;
+  background-color: #0052a4;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+  display: none; /* escondido por padrão */
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 0 15px rgba(30,144,255,0.6);
+  transition: all 0.3s ease;
+  z-index: 9999;
+}
+
+#btnTopo:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px rgba(30,144,255,0.8);
+}
+
+/* Modo claro */
+[data-theme="light"] #btnTopo {
+  background-color: #0077ff;
+  color: #fff;
+}
+
+/* rolagem suave */
+html {
+  scroll-behavior: smooth;
+}
+
+/* botao dowload curriculo */
+
+.btn-download {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(30, 143, 255, 0);
+  border: 1px solid rgba(30, 143, 255, 0);
+  border-radius: 8px;
+  padding: 6px 10px;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.btn-download:hover {
+  background: rgba(30, 144, 255, 0.4);
+  box-shadow: 0 0 10px rgba(30,144,255,0.6);
+  transform: translateY(-2px);
+}
+
+.icon-download {
+  width: 20px;
+  height: 20px;
+}
+
+[data-theme="light"] .btn-download {
+  color: #000;
+  border-color: rgba(0,0,0,0.4);
+  background: rgba(0,0,0,0.05);
+}
+
+[data-theme="light"] .btn-download:hover {
+  background: rgba(0,0,0,0.1);
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+/* ========== 🌍 RESPONSIVIDADE GERAL ========== */
+
+/* 🟦 Telas até 1200px (laptops e tablets grandes) */
+@media (max-width: 1200px) {
+  .texto-ola {
+    left: 60px;
+    top: 160px;
+  }
+
+  .texto-ola h1,
+  .texto-ola h2 {
+    font-size: 36px;
+  }
+
+  .code-card {
+    margin-left: 0;
+    width: 90%;
+  }
+
+  .text-card {
+    margin-left: 0;
+    width: 80%;
+  }
+
+  .about {
+    margin-left: 80px;
+  }
+}
+
+/* 🟦 Telas até 992px (tablets) */
+@media (max-width: 992px) {
+  .navbar {
+    flex-direction: column;
+    padding: 15px;
+    gap: 10px;
+  }
+
+  .texto-ola {
+    position: static;
+    text-align: center;
+    margin-top: 160px;
+  }
+
+  .right-cards {
+    position: static;
+    transform: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    margin: 40px auto;
+  }
+
+  .code-card,
+  .text-card {
+    width: 90%;
+    margin: 0 auto;
+  }
+
+  .about {
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .photo-card {
+    margin: 0 auto 40px;
+  }
+
+  .contato {
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+  }
+
+  .form-contato {
+    width: 100%;
+    max-width: 500px;
+    padding: 40px;
+  }
+
+  .contato-esquerda h2 {
+    font-size: 40px;
+    text-align: center;
+  }
+
+  .telefone {
+    justify-content: center;
+  }
+
+  .ou {
+    margin: 15px auto;
+    text-align: center;
+  }
+}
+
+/* 🟦 Telas até 768px (celulares grandes) */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none; /* esconder menu em telas pequenas */
+  }
+
+  .dark-mode-btn {
+    width: 45px;
+    height: 45px;
+  }
+
+  .texto-ola h1,
+  .texto-ola h2 {
+    font-size: 28px;
+  }
+
+  .skills-icons {
+    gap: 20px;
+  }
+
+  .projeto-card {
+    flex-direction: column;
+    text-align: center;
+    width: 90%;
+  }
+
+  .img-box {
+    width: 100%;
+    max-width: 300px;
+    height: 200px;
+  }
+
+  .conteudo {
+    padding: 0;
+  }
+
+  .btn-ver-todos {
+    font-size: 14px;
+    padding: 8px 16px;
+  }
+}
+
+/* 🟦 Telas até 480px (celulares pequenos) */
+@media (max-width: 480px) {
+  .texto-ola h1,
+  .texto-ola h2 {
+    font-size: 24px;
+  }
+
+  .about-title {
+    font-size: 26px;
+  }
+
+  .about-text {
+    font-size: 13px;
+  }
+
+  .contato-esquerda h2 {
+    font-size: 32px;
+  }
+
+  .btn-social {
+    font-size: 14px;
+    padding: 6px 12px;
+  }
+
+  .telefone {
+    font-size: 20px;
+  }
+
+  .form-contato {
+    padding: 25px;
+    gap: 15px;
+  }
+
+  .form-contato button {
+    margin: 0 auto;
+  }
+
+  .rodape p {
+    font-size: 14px;
+  }
+}
+
+
+
+
+@media (max-width: 900px) {
+  .projeto-card {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+
+/* Responsividade (mobile) */
+@media (max-width: 900px) {
+  .right-cards {
+    position: static;
+    transform: none;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    gap: 30px;
+    max-width: 90vw;
+    margin: 0 auto 20px;
+  }
+
+  .code-card, .text-card {
+    width: 100% !important;
+    max-height: none;
+  }
+}
+
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .nav-links {
+    gap: 10px;
+  }
+  .navbar {
+    flex-direction: column;
+    padding: 15px 20px;
+  }
+}
